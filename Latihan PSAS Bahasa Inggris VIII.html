@@ -1,0 +1,1302 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Latihan PSAS Bahasa Inggris VIII</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Layout: satu soal per layar, bilah aksi tetap di bawah (ibu jari), palet soal di lembar geser. Warna lembut agar nyaman di mata. */
+:root{
+  --bg:#EDF1EF;--card:#F8FAF9;--fg:#1F2B28;--muted:#546560;--line:#C7D3CE;
+  --accent:#1B3F8B;--accent-soft:#DDE6F5;--on-accent:#F8FAF9;
+  --ok:#1F6B45;--ok-soft:#DCEFE3;--bad:#9F3B2B;--bad-soft:#F6E2DD;--warn:#7A5A0E;--warn-soft:#F3E9CF;
+  --font:"Atkinson Hyperlegible",system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#11181A;--card:#192225;--fg:#E2E9E6;--muted:#9DADA7;--line:#2E3C40;
+    --accent:#8DB8E6;--accent-soft:#1F3140;--on-accent:#0E1A24;
+    --ok:#7CCB9B;--ok-soft:#173326;--bad:#F0A394;--bad-soft:#3A201B;--warn:#E3C06B;--warn-soft:#352C14;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#11181A;--card:#192225;--fg:#E2E9E6;--muted:#9DADA7;--line:#2E3C40;
+  --accent:#8DB8E6;--accent-soft:#1F3140;--on-accent:#0E1A24;
+  --ok:#7CCB9B;--ok-soft:#173326;--bad:#F0A394;--bad-soft:#3A201B;--warn:#E3C06B;--warn-soft:#352C14;
+  color-scheme:dark;
+}
+html{font-size:18px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:1rem;line-height:1.55;padding-bottom:7rem}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 60 30%22 preserveAspectRatio=%22xMidYMid slice%22%3E%3CclipPath id=%22s%22%3E%3Cpath d=%22M0,0 v30 h60 v-30 z%22/%3E%3C/clipPath%3E%3CclipPath id=%22t%22%3E%3Cpath d=%22M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z%22/%3E%3C/clipPath%3E%3Cg clip-path=%22url%28%23s%29%22%3E%3Cpath d=%22M0,0 v30 h60 v-30 z%22 fill=%22%23012169%22/%3E%3Cpath d=%22M0,0 L60,30 M60,0 L0,30%22 stroke=%22%23fff%22 stroke-width=%226%22/%3E%3Cpath d=%22M0,0 L60,30 M60,0 L0,30%22 clip-path=%22url%28%23t%29%22 stroke=%22%23C8102E%22 stroke-width=%224%22/%3E%3Cpath d=%22M30,0 v30 M0,15 h60%22 stroke=%22%23fff%22 stroke-width=%2210%22/%3E%3Cpath d=%22M30,0 v30 M0,15 h60%22 stroke=%22%23C8102E%22 stroke-width=%226%22/%3E%3C/g%3E%3C/svg%3E") center/cover no-repeat;opacity:.13}
+:root[data-theme="dark"] body::after{opacity:.22}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body::after{opacity:.22}}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+button,input{font:inherit;color:inherit}
+h1,h2,h3,p{margin:0}
+.gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:44rem;margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* tombol */
+.btn{min-height:3.1rem;padding:0 1.1rem;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;transition:background .15s,border-color .15s}
+.btn:hover:not(:disabled){border-color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.big{min-height:3.5rem;width:100%;font-size:1.1rem}
+.btn.sm{min-height:2.75rem;padding:0 .9rem}
+.btn.sq{width:3.25rem;padding:0;font-size:1.5rem}
+.btn:disabled{opacity:.45;cursor:default}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top-in{display:grid;grid-template-columns:auto 1fr auto;gap:.8rem;align-items:center;padding-block:.55rem}
+.prog{min-width:0;display:grid;gap:.35rem}
+.prog-t{font-size:.95rem;white-space:nowrap}
+.meter{height:.5rem;border-radius:99px;background:var(--line);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.timer{min-width:5.3rem;text-align:center;border:1.5px solid var(--line);border-radius:12px;padding:.25rem .55rem;background:var(--card);display:flex;flex-direction:column;line-height:1.15}
+.timer small{font-size:.72rem;color:var(--muted)}
+.timer b{font-size:1.3rem;font-variant-numeric:tabular-nums}
+.timer.t-warn{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
+.timer.t-warn small{color:inherit}
+.timer.t-bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.timer.t-bad small{color:inherit}
+
+/* kartu */
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.1rem 1rem}
+main{padding-top:1rem}
+.q{display:grid;gap:.9rem}
+.chip{justify-self:start;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:.25rem .65rem;border-radius:99px}
+.tip{font-size:.9rem;color:var(--muted);margin-top:-.4rem}
+.pass{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;display:grid;gap:.55rem}
+.pass .pl{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pass .pb{line-height:1.75;font-size:1.05rem}
+.pass{background:var(--card)}
+.gloss{border-top:1px dashed var(--line);margin-top:.3rem;padding-top:.5rem}
+.gloss summary{cursor:pointer;font-weight:700;color:var(--accent);min-height:2.2rem;display:flex;align-items:center}
+.gloss dl{margin:.4rem 0 0;display:grid;grid-template-columns:max-content 1fr;gap:.3rem .9rem;font-size:.95rem}
+.gloss dt{font-weight:700}.gloss dd{margin:0;color:var(--muted)}
+.flagbar{height:4.5rem;border-radius:14px;margin:.2rem 0 .4rem;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 60 30%22 preserveAspectRatio=%22xMidYMid slice%22%3E%3CclipPath id=%22s%22%3E%3Cpath d=%22M0,0 v30 h60 v-30 z%22/%3E%3C/clipPath%3E%3CclipPath id=%22t%22%3E%3Cpath d=%22M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z%22/%3E%3C/clipPath%3E%3Cg clip-path=%22url%28%23s%29%22%3E%3Cpath d=%22M0,0 v30 h60 v-30 z%22 fill=%22%23012169%22/%3E%3Cpath d=%22M0,0 L60,30 M60,0 L0,30%22 stroke=%22%23fff%22 stroke-width=%226%22/%3E%3Cpath d=%22M0,0 L60,30 M60,0 L0,30%22 clip-path=%22url%28%23t%29%22 stroke=%22%23C8102E%22 stroke-width=%224%22/%3E%3Cpath d=%22M30,0 v30 M0,15 h60%22 stroke=%22%23fff%22 stroke-width=%2210%22/%3E%3Cpath d=%22M30,0 v30 M0,15 h60%22 stroke=%22%23C8102E%22 stroke-width=%226%22/%3E%3C/g%3E%3C/svg%3E") center/cover;border:1px solid var(--line)}
+.pass h3{font-size:1.05rem;line-height:1.35}
+.pass .pb{display:grid;gap:.6rem;font-size:1rem}
+.qt{font-size:1.2rem;line-height:1.6;text-wrap:pretty}
+.note{background:var(--warn-soft);color:var(--warn);border:1.5px solid var(--warn);border-radius:12px;padding:.75rem 1rem;margin-bottom:.9rem;font-weight:700}
+
+/* pilihan */
+.opts{display:grid;gap:.65rem}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{display:flex;gap:.8rem;align-items:flex-start;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:.8rem .85rem;min-height:3.4rem;cursor:pointer;transition:background .15s,border-color .15s}
+.opt:disabled{cursor:default;color:inherit}
+.opt .lt{flex:none;width:2rem;height:2rem;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:.9rem;background:var(--card)}
+.opts.mc .opt .lt{border-radius:8px}
+.opt .ot{display:grid;gap:.2rem;padding-top:.15rem;min-width:0;overflow-wrap:anywhere}
+.opts.two .opt{justify-content:center;align-items:center;text-align:center;font-weight:700;font-size:1.1rem;min-height:3.75rem}
+.opts.two .opt .ot{justify-items:center;padding-top:0}
+.tag{font-size:.82rem;font-weight:700}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.sel .lt{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--fg)}
+.opt.ok .lt{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.opt.ok .tag{color:var(--ok)}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft);color:var(--fg)}
+.opt.bad .lt{background:var(--bad);border-color:var(--bad);color:var(--bg)}
+.opt.bad .tag{color:var(--bad)}
+.opt.miss{border:1.5px dashed var(--ok);color:var(--fg)}
+.opt.miss .tag{color:var(--ok)}
+
+/* petunjuk dan umpan balik */
+.hint{background:var(--warn-soft);border:1.5px solid var(--warn);border-radius:12px;padding:.8rem 1rem;scroll-margin-bottom:7rem}
+.hint b{color:var(--warn)}
+.fb{border:1.5px solid var(--line);border-radius:12px;padding:1rem;display:grid;gap:.5rem;scroll-margin-top:5.5rem;scroll-margin-bottom:7rem}
+.fb h2{font-size:1.15rem}
+.fb .key{font-size:.95rem}
+.fb.ok{background:var(--ok-soft);border-color:var(--ok)}
+.fb.ok h2{color:var(--ok)}
+.fb.bad{background:var(--bad-soft);border-color:var(--bad)}
+.fb.bad h2{color:var(--bad)}
+.fb.none{background:var(--warn-soft);border-color:var(--warn)}
+.fb.none h2{color:var(--warn)}
+.fb p:last-child{text-wrap:pretty}
+
+/* bilah bawah */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--bg);border-top:1px solid var(--line);padding-top:.65rem;padding-bottom:calc(.65rem + env(safe-area-inset-bottom,0px))}
+.bar-in{display:grid;grid-template-columns:auto 1fr 1.5fr;gap:.6rem}
+
+/* mulai */
+.start{padding-top:2rem}
+.start .wrap{display:grid;gap:1.1rem}
+.eyebrow{font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:1.65rem;line-height:1.25;text-wrap:balance}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem .5rem;text-align:center;display:grid}
+.facts b{font-size:1.5rem;font-variant-numeric:tabular-nums}
+.facts span{font-size:.85rem;color:var(--muted)}
+.form{display:grid;gap:.5rem}
+.form label{font-weight:700;margin-top:.4rem}
+.form label small{font-weight:400;color:var(--muted)}
+.form input{width:100%;box-sizing:border-box;min-height:3.25rem;padding:0 .9rem;border-radius:12px;border:1.5px solid var(--line);background:var(--bg)}
+.form input:focus{border-color:var(--accent)}
+.err{color:var(--bad);font-weight:700}
+.date,.fine{font-size:.9rem;color:var(--muted)}
+.form .btn{margin-top:.7rem}
+.parts{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.95rem}
+.parts li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem .1rem;border-bottom:1px solid var(--line)}
+
+/* hasil */
+.res{padding-top:1.5rem}
+.res .wrap{display:grid;gap:1rem}
+.who{color:var(--muted);font-size:.95rem}
+.score{display:flex;align-items:baseline;gap:.5rem}
+.score b{font-size:4rem;line-height:1;font-variant-numeric:tabular-nums}
+.score span{color:var(--muted)}
+.rows{display:grid;gap:.9rem}
+.row{display:grid;gap:.35rem}
+.row div:first-child{display:flex;justify-content:space-between;gap:1rem}
+.row .meter i.ok{background:var(--ok)}
+.badge{display:inline-block;background:var(--warn-soft);color:var(--warn);border:1.5px solid var(--warn);border-radius:99px;padding:.1rem .7rem;font-weight:700;font-size:.9rem}
+.acts{display:grid;gap:.6rem}
+.copybox{width:100%;box-sizing:border-box;min-height:7rem;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:.7rem}
+h3{font-size:1rem}
+
+/* lembar daftar soal */
+.scrim{position:fixed;inset:0;background:rgba(8,14,13,.55);z-index:70}
+.drawer{position:fixed;left:0;right:0;bottom:0;z-index:80;max-height:88%;overflow:auto;background:var(--bg);border-radius:18px 18px 0 0;border:1px solid var(--line);padding-top:1rem;padding-bottom:calc(1.2rem + env(safe-area-inset-bottom,0px))}
+.d-in{max-width:44rem;margin:0 auto;display:grid;gap:1rem}
+.d-head{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.d-head h2{font-size:1.2rem}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(3.1rem,1fr));gap:.5rem;margin-top:.5rem}
+.pn{min-height:3.1rem;border-radius:10px;border:1.5px solid var(--line);background:var(--card);font-weight:700;cursor:pointer;position:relative;display:grid;place-items:center;line-height:1.1}
+.pn small{font-size:.7rem;font-weight:700}
+.pn.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.pn.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.pn.sel{border-color:var(--accent);background:var(--accent-soft)}
+.pn.cur{outline:3px solid var(--accent);outline-offset:1px}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.85rem;color:var(--muted)}
+.seg{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.seg .btn{flex:1;min-width:5rem}
+.seg .btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+
+@media (max-width:380px){
+  .top-in{gap:.5rem}
+  .timer{min-width:4.7rem}
+  .btn.sq{width:2.9rem}
+  .opts.two{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<div id="app"></div>
+<noscript>Halaman ini membutuhkan JavaScript.</noscript>
+<script>
+var PASS={"A":{"k":"Dialog","t":"After the Race","nt":true,"h":"<p><b>Rina:</b> Congratulations, Dimas! You won the sack race!</p><p><b>Dimas:</b> Thank you, Rina. I am very happy. I practiced every afternoon last week.</p><p><b>Rina:</b> It shows! You ran very fast.</p><p><b>Dimas:</b> I was nervous at first, but my friends cheered for me.</p><p><b>Rina:</b> Well done! Do you want to join the cracker-eating contest next?</p><p><b>Dimas:</b> No, thanks. I don't like crackers. I prefer the tug of war.</p>","g":[["congratulations","selamat"],["sack race","lomba balap karung"],["practice (practiced)","berlatih"],["it shows","terlihat hasilnya"],["nervous","gugup"],["cheer for (cheered)","menyemangati"],["well done","bagus sekali"],["join","ikut serta"],["contest","lomba"],["prefer","lebih suka"],["tug of war","tarik tambang"]]},"C":{"k":"Teks","t":"Independence Day at My School","h":"<p>Last Saturday, my school celebrated Independence Day. We wore red and white clothes. First, we had a flag ceremony in the school yard. The principal gave a short speech, and the flag went up slowly while we sang the national anthem.</p><p>After that, we played traditional games. I joined the sack race, and my best friend, Salsa, joined the marble race. Our teacher told us to be fair and to cheer for every team. I did not win, but I felt proud because I did my best.</p><p>In the afternoon, we ate together and cleaned the school yard. It was a tiring but happy day.</p>","g":[["celebrate (celebrated)","merayakan"],["flag ceremony","upacara bendera"],["principal","kepala sekolah"],["speech","pidato"],["national anthem","lagu kebangsaan"],["traditional","tradisional"],["marble race","lomba kelereng"],["fair","adil"],["cheer for","menyemangati"],["proud","bangga"],["do my best","berusaha sebaik mungkin"],["tiring","melelahkan"]]},"D":{"k":"Cerita","t":"The Little Fox and the Old Crow","h":"<p>One cold morning, a little fox walked in the forest. He was hungry, so he looked for food. Under a big tree, he saw an old crow. The crow was thin and weak. She could not fly because her wing was hurt.</p><p>The fox had only one small apple. He wanted to eat it, but he felt sorry for the crow. Finally, he gave the apple to her. The crow smiled and said, “Thank you, kind fox.”</p><p>Every day after that, the fox brought food and water to the crow. A week later, her wing was strong again. She flew up high and found a sweet berry tree for the fox. From that day, they were best friends.</p>","g":[["forest","hutan"],["hungry","lapar"],["crow","burung gagak"],["thin","kurus"],["weak","lemah"],["wing","sayap"],["hurt","terluka"],["feel sorry for","merasa kasihan pada"],["finally","akhirnya"],["berry","buah beri"],["strong","kuat"],["kind","baik hati"]]},"E":{"k":"Puisi","t":"Be Kind","h":"<p>A smile is free,<br>A hello is small,<br>But kindness shared<br>Can help us all.</p><p>Lend a hand,<br>Share your lunch,<br>A gentle word<br>Means so much.</p>","g":[["smile","senyum"],["free","gratis, cuma-cuma"],["share (shared)","berbagi"],["kindness","kebaikan"],["lend a hand","membantu"],["gentle","lembut"],["means so much","sangat berarti"]]},"F":{"k":"Poster","t":"Save Water","h":"<p><b>SAVE WATER, SAVE LIFE!</b></p><p>Turn off the tap while you brush your teeth.<br>Take a short shower.<br>Reuse water to water the plants.<br>Report a leaking pipe.</p><p>Water is precious. Do not waste it!</p>","g":[["tap","keran"],["brush","menyikat"],["shower","mandi pancuran"],["reuse","memakai ulang"],["leaking pipe","pipa bocor"],["report","melaporkan"],["precious","berharga"],["waste","membuang-buang"]],"nt":true},"G":{"k":"Teks","t":"A Parade in My Town","h":"<p>Last Monday, my family watched a parade in our town. It started at nine o'clock. First, a marching band walked along the street. Then, students in colorful costumes danced behind the band.</p><p>After that, three big trucks decorated with flowers passed by. My little brother clapped and shouted happily. Finally, the parade ended at the town square, and we bought fried bananas there.</p>","g":[["parade","pawai, karnaval"],["marching band","drum band"],["costume","kostum"],["decorated","dihias"],["pass by (passed by)","lewat"],["clap (clapped)","bertepuk tangan"],["shout (shouted)","berteriak"],["square","alun-alun"],["fried bananas","pisang goreng"]]},"H":{"k":"Presentasi","t":"Saving Electricity","h":"<p>Good morning, everyone. Today I will talk about saving electricity at home.</p><p>In my opinion, we should save electricity because it protects our money and our environment. First, turn off the lights when you leave a room. Second, unplug your charger when it is not in use. Third, use a fan instead of an air conditioner when the weather is not too hot.</p><p>I hope everyone can start doing these simple things. Thank you for listening.</p>","g":[["electricity","listrik"],["in my opinion","menurut pendapat saya"],["protect","melindungi"],["environment","lingkungan"],["turn off","mematikan"],["unplug","mencabut kabel"],["charger","pengisi daya"],["instead of","daripada, sebagai ganti"],["air conditioner","AC"],["weather","cuaca"],["simple","sederhana"]]}};
+var DATA=[
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Congratulating",
+  "q": "Rina says, “Congratulations, Dimas!” Why does she say that?",
+  "h": "Congratulations dipakai saat seseorang berhasil atau menang.",
+  "e": "“Congratulations” berarti selamat. Rina mengucapkannya karena Dimas menang lomba balap karung.",
+  "tx": "A",
+  "o": [
+   "She is angry with Dimas.",
+   "She wants to join the sack race.",
+   "She wants Dimas to practice again.",
+   "She is happy because Dimas won the race."
+  ],
+  "k": "D"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Detail",
+  "q": "What did Dimas do last week?",
+  "h": "Cari kalimat yang memuat last week.",
+  "e": "Dimas berkata, “I practiced every afternoon last week.” Artinya, ia berlatih setiap sore minggu lalu.",
+  "tx": "A",
+  "o": [
+   "He joined the tug of war.",
+   "He cheered for his friends.",
+   "He practiced every afternoon.",
+   "He ate crackers every afternoon."
+  ],
+  "k": "C"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Feelings",
+  "q": "How did Dimas feel at first?",
+  "h": "Cari kata feel atau was setelah kata at first.",
+  "e": "Dimas berkata, “I was nervous at first.” Nervous artinya gugup.",
+  "tx": "A",
+  "o": [
+   "bored",
+   "sleepy",
+   "nervous",
+   "very angry"
+  ],
+  "k": "C"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 0 · Likes and dislikes",
+  "q": "Dimas does not like crackers. Which contest does he prefer?",
+  "h": "Prefer berarti lebih suka.",
+  "e": "Dimas berkata, “I prefer the tug of war.” Prefer berarti lebih suka, jadi ia lebih suka tarik tambang.",
+  "tx": "A",
+  "o": [
+   "the sack race",
+   "the tug of war",
+   "the marble race at school",
+   "the cracker-eating contest"
+  ],
+  "k": "B"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Past tense",
+  "q": "Last Sunday, we ____ the flag at school.",
+  "h": "Last Sunday menunjukkan kejadian di masa lalu.",
+  "e": "Kata last Sunday menandakan masa lalu, jadi kata kerjanya memakai bentuk lampau: raised.",
+  "o": [
+   "raise",
+   "raised",
+   "raises",
+   "raising"
+  ],
+  "k": "B"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Irregular verb",
+  "q": "My brother ____ the running race yesterday.",
+  "h": "Win termasuk kata kerja tak beraturan. Bentuk lampaunya bukan winned.",
+  "e": "Bentuk lampau dari win adalah won. Karena ada kata yesterday, kita memakai bentuk lampau.",
+  "o": [
+   "win",
+   "won",
+   "wins",
+   "winning"
+  ],
+  "k": "B"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Time connectives",
+  "q": "First, we lined up in the school yard. ____, we sang the national anthem. Finally, we raised the flag.",
+  "h": "Kata yang dicari menunjukkan urutan setelah first.",
+  "e": "Next berarti selanjutnya, dipakai untuk urutan kejadian: first, next, finally. But, or, dan because tidak menunjukkan urutan.",
+  "o": [
+   "Or",
+   "But",
+   "Next",
+   "Because"
+  ],
+  "k": "C"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 0 · Certainty",
+  "q": "Dani says, “I am sure our class will win.” This sentence expresses ....",
+  "h": "I am sure berarti aku yakin.",
+  "e": "“I am sure” berarti aku yakin, jadi kalimat ini menyatakan certainty (keyakinan).",
+  "o": [
+   "dislike",
+   "a request",
+   "certainty",
+   "an apology"
+  ],
+  "k": "C"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Main idea",
+  "q": "What is the text about?",
+  "h": "Lihat judul teks.",
+  "e": "Judul dan isi teks menceritakan perayaan Hari Kemerdekaan di sekolah: upacara, lomba, makan bersama, dan bersih-bersih.",
+  "tx": "C",
+  "o": [
+   "A holiday at the beach",
+   "A traditional food festival",
+   "A visit to the principal’s house",
+   "A school’s Independence Day celebration"
+  ],
+  "k": "D"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Sequence",
+  "q": "What did the students do first?",
+  "h": "Cari kata first.",
+  "e": "Teks menyebut, “First, we had a flag ceremony in the school yard.” Jadi kegiatan pertama adalah upacara bendera.",
+  "tx": "C",
+  "o": [
+   "They ate together.",
+   "They had a flag ceremony.",
+   "They cleaned the school yard.",
+   "They played traditional games."
+  ],
+  "k": "B"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Detail",
+  "q": "Who joined the marble race?",
+  "h": "Cari kata marble race.",
+  "e": "Penulis ikut balap karung, sedangkan sahabatnya, Salsa, ikut lomba kelereng (marble race).",
+  "tx": "C",
+  "o": [
+   "Salsa",
+   "The writer",
+   "The teacher",
+   "The principal"
+  ],
+  "k": "A"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Reason",
+  "q": "Why did the writer feel proud?",
+  "h": "Cari kalimat dengan kata proud.",
+  "e": "Teks berkata, “I did not win, but I felt proud because I did my best.” Penulis tidak menang, tetapi bangga karena sudah berusaha sebaik mungkin.",
+  "tx": "C",
+  "o": [
+   "Because the teacher gave a prize.",
+   "Because the principal cheered alone.",
+   "Because the writer won the sack race.",
+   "Because the writer did his or her best."
+  ],
+  "k": "D"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Vocabulary",
+  "q": "The word “tiring” in the last paragraph means ....",
+  "h": "Tired berarti lelah. Tiring berarti membuat kita lelah.",
+  "e": "Tiring berarti melelahkan, yaitu membuat kita merasa tired (capai). Hari itu penuh kegiatan, jadi wajar melelahkan.",
+  "tx": "C",
+  "o": [
+   "very funny",
+   "full of colors",
+   "boring and quiet",
+   "making us feel tired"
+  ],
+  "k": "D"
+ },
+ {
+  "t": "pg",
+  "b": 1,
+  "tp": "Chapter 1 · Purpose",
+  "q": "What is the purpose of the text?",
+  "h": "Teks ini menceritakan kejadian hari Sabtu lalu.",
+  "e": "Teks recount bertujuan menceritakan kejadian yang sudah terjadi. Ciri utamanya: urutan kejadian dan kata kerja lampau, seperti celebrated, wore, dan played.",
+  "tx": "C",
+  "o": [
+   "To describe a place",
+   "To persuade readers",
+   "To give instructions",
+   "To tell about past events"
+  ],
+  "k": "D"
+ },
+ {
+  "t": "pg",
+  "b": 2,
+  "tp": "Chapter 2 · Setting",
+  "q": "Where was the old crow when the fox saw her?",
+  "h": "Cari kata under.",
+  "e": "Teks berkata, “Under a big tree, he saw an old crow.” Jadi gagak itu berada di bawah pohon besar.",
+  "tx": "D",
+  "o": [
+   "Under a big tree",
+   "In a small house",
+   "On a high mountain",
+   "Beside a long river"
+  ],
+  "k": "A"
+ },
+ {
+  "t": "pg",
+  "b": 2,
+  "tp": "Chapter 2 · Reason",
+  "q": "Why could the crow not fly?",
+  "h": "Cari kata could not fly.",
+  "e": "Teks berkata, “She could not fly because her wing was hurt.” Sayap gagak itu terluka, jadi ia tidak bisa terbang.",
+  "tx": "D",
+  "o": [
+   "Because it was raining.",
+   "Because she was too fat.",
+   "Because her wing was hurt.",
+   "Because she was very sleepy."
+  ],
+  "k": "C"
+ },
+ {
+  "t": "pg",
+  "b": 2,
+  "tp": "Chapter 2 · Feelings",
+  "q": "How did the fox feel when he saw the crow?",
+  "h": "Feel sorry for artinya merasa kasihan pada.",
+  "e": "Teks berkata, “He felt sorry for the crow.” Rubah merasa kasihan, lalu memberikan apelnya.",
+  "tx": "D",
+  "o": [
+   "He was afraid of her.",
+   "He was angry with her.",
+   "He felt sorry for her.",
+   "He felt jealous of her."
+  ],
+  "k": "C"
+ },
+ {
+  "t": "pg",
+  "b": 2,
+  "tp": "Chapter 2 · Ending",
+  "q": "What happened at the end of the story?",
+  "h": "Baca paragraf terakhir.",
+  "e": "Sayap gagak sembuh, ia terbang dan menemukan pohon beri untuk rubah. Setelah itu mereka menjadi sahabat.",
+  "tx": "D",
+  "o": [
+   "The fox ate the apple alone.",
+   "The fox got hurt in the forest.",
+   "The crow flew away to another forest.",
+   "The crow helped the fox, and they became friends."
+  ],
+  "k": "D"
+ },
+ {
+  "t": "pg",
+  "b": 2,
+  "tp": "Chapter 2 · Moral value",
+  "q": "What is the moral value of the story?",
+  "h": "Moral value adalah pesan baik dari cerita.",
+  "e": "Rubah menolong gagak walaupun ia sendiri lapar, lalu kebaikannya dibalas. Pesannya, kita perlu menolong orang yang membutuhkan.",
+  "tx": "D",
+  "o": [
+   "We should not talk to strangers.",
+   "We should help others who need help.",
+   "We should keep our food for ourselves.",
+   "We should eat first before we help others."
+  ],
+  "k": "B"
+ },
+ {
+  "t": "pg",
+  "b": 2,
+  "tp": "Chapter 2 · Poem",
+  "q": "What is the poem about?",
+  "h": "Lihat judul puisi dan kata kindness.",
+  "e": "Judul Be Kind dan kata kindness menunjukkan bahwa puisi ini tentang bersikap baik kepada orang lain.",
+  "tx": "E",
+  "o": [
+   "school",
+   "nature",
+   "being kind to others",
+   "traveling in other countries"
+  ],
+  "k": "C"
+ },
+ {
+  "t": "pg",
+  "b": 2,
+  "tp": "Chapter 2 · Rhyme",
+  "q": "Which words rhyme (have the same ending sound)?",
+  "h": "Rima adalah bunyi akhir yang sama, seperti ball dan tall.",
+  "e": "Small dan all sama-sama berakhiran bunyi -all, jadi berima. Pasangan lain bunyi akhirnya berbeda.",
+  "tx": "E",
+  "o": [
+   "small and all",
+   "free and lunch",
+   "share and much",
+   "hand and gentle"
+  ],
+  "k": "A"
+ },
+ {
+  "t": "pg",
+  "b": 2,
+  "tp": "Chapter 2 · Vocabulary",
+  "q": "What does “Lend a hand” mean?",
+  "h": "Pikirkan perbuatan baik kepada orang lain.",
+  "e": "“Lend a hand” adalah ungkapan yang berarti membantu seseorang. Tangan tidak benar-benar dipinjamkan.",
+  "tx": "E",
+  "o": [
+   "Shake hands",
+   "Wave goodbye",
+   "Help someone",
+   "Hold a pencil"
+  ],
+  "k": "C"
+ },
+ {
+  "t": "pg",
+  "b": 3,
+  "tp": "Chapter 3 · Poster",
+  "q": "What is the purpose of the poster?",
+  "h": "Lihat judul besar pada poster.",
+  "e": "Judul poster, “Save water, save life!”, mengajak orang menghemat air. Isinya berupa cara-cara menghemat air.",
+  "tx": "F",
+  "o": [
+   "To sell water bottles",
+   "To ask people to save water",
+   "To tell a story about a river",
+   "To announce a swimming contest"
+  ],
+  "k": "B"
+ },
+ {
+  "t": "pg",
+  "b": 3,
+  "tp": "Chapter 3 · Instruction",
+  "q": "Which sentence is an instruction?",
+  "h": "Instruksi dimulai dengan kata kerja dan menyuruh kita melakukan sesuatu.",
+  "e": "“Take a short shower” adalah instruksi (perintah) karena diawali kata kerja. “Water is precious” hanyalah pernyataan.",
+  "tx": "F",
+  "o": [
+   "Do not waste it!",
+   "Water is precious.",
+   "Take a short shower.",
+   "Save water, save life!"
+  ],
+  "k": "C"
+ },
+ {
+  "t": "pg",
+  "b": 3,
+  "tp": "Chapter 3 · Detail",
+  "q": "What should we do about a leaking pipe?",
+  "h": "Cari kata leaking pipe pada poster.",
+  "e": "Poster menyuruh kita, “Report a leaking pipe.” Report berarti melaporkan.",
+  "tx": "F",
+  "o": [
+   "Use it",
+   "Hide it",
+   "Ignore it",
+   "Report it"
+  ],
+  "k": "D"
+ },
+ {
+  "t": "mcma",
+  "b": 1,
+  "tp": "Chapter 1 · Past tense",
+  "q": "Which sentences are in the past tense?",
+  "h": "Tiga kalimat memakai bentuk lampau. Satu kalimat menyatakan kebiasaan.",
+  "e": "Visited, went, dan played adalah bentuk lampau. “I walk to school every day” memakai bentuk sekarang untuk kebiasaan.",
+  "o": [
+   "I walk to school every day.",
+   "We visited the museum last week.",
+   "She went to the parade yesterday.",
+   "They played marbles after school."
+  ],
+  "k": [
+   "B",
+   "C",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 1,
+  "tp": "Chapter 1 · Irregular verbs",
+  "q": "Which pairs of verbs (now – past) are correct?",
+  "h": "Satu pasangan salah karena write bukan kata kerja beraturan.",
+  "e": "Go-went, eat-ate, dan see-saw adalah pasangan yang benar. Bentuk lampau write adalah wrote, bukan writed.",
+  "o": [
+   "go – went",
+   "eat – ate",
+   "see – saw",
+   "write – writed"
+  ],
+  "k": [
+   "A",
+   "B",
+   "C"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 1,
+  "tp": "Chapter 1 · Praise",
+  "q": "Which expressions can we use to praise or congratulate someone?",
+  "h": "Pilih ucapan yang menyenangkan hati. Satu ucapan dipakai saat sedih.",
+  "e": "Well done, great job, dan congratulations dipakai untuk memuji atau mengucapkan selamat. “That’s too bad” dipakai saat seseorang mengalami hal yang buruk.",
+  "o": [
+   "Well done!",
+   "Great job!",
+   "That’s too bad.",
+   "Congratulations!"
+  ],
+  "k": [
+   "A",
+   "B",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 1,
+  "tp": "Chapter 1 · Detail",
+  "q": "What happened in the parade?",
+  "h": "Tiga hal benar terjadi pada pagi hari. Satu tidak disebut.",
+  "e": "Teks menyebut drum band, siswa berkostum yang menari, dan truk berhias bunga. Kembang api tidak disebut, dan pawai dimulai pukul sembilan.",
+  "tx": "G",
+  "o": [
+   "Fireworks lit the sky at night.",
+   "Students danced in colorful costumes.",
+   "A marching band walked along the street.",
+   "Trucks decorated with flowers passed by."
+  ],
+  "k": [
+   "B",
+   "C",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 1,
+  "tp": "Chapter 1 · Time connectives",
+  "q": "Which words show the order of events in the text?",
+  "h": "Cari kata urutan: pertama, setelah itu, akhirnya.",
+  "e": "First, after that, dan finally menunjukkan urutan kejadian. Because menunjukkan alasan, bukan urutan.",
+  "tx": "G",
+  "o": [
+   "First",
+   "Finally",
+   "Because",
+   "After that"
+  ],
+  "k": [
+   "A",
+   "B",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 1,
+  "tp": "Chapter 1 · True statements",
+  "q": "Which statements are true about the writer’s family?",
+  "h": "Ada tiga pernyataan yang sesuai teks.",
+  "e": "Keluarga itu menonton pawai (bukan ikut drum band), adik bertepuk tangan dan berteriak, dan mereka membeli pisang goreng di alun-alun.",
+  "tx": "G",
+  "o": [
+   "They joined the marching band.",
+   "They watched the parade last Monday.",
+   "The little brother clapped and shouted.",
+   "They bought fried bananas at the town square."
+  ],
+  "k": [
+   "B",
+   "C",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 1,
+  "tp": "Chapter 1 · Past tense",
+  "q": "Which words in the text are past tense verbs?",
+  "h": "Satu kata bukan bentuk lampau.",
+  "e": "Watched, started, dan clapped adalah bentuk lampau. Dance adalah bentuk dasar, sedangkan bentuk lampau yang dipakai dalam teks adalah danced.",
+  "tx": "G",
+  "o": [
+   "dance",
+   "watched",
+   "started",
+   "clapped"
+  ],
+  "k": [
+   "B",
+   "C",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 3,
+  "tp": "Chapter 3 · Presentation",
+  "q": "Which expressions are used to open and close the presentation?",
+  "h": "Satu ungkapan biasanya dipakai pada awal cerita.",
+  "e": "Presentasi dibuka dengan salam dan topik, lalu ditutup dengan ucapan terima kasih. “Once upon a time” adalah pembuka cerita.",
+  "tx": "H",
+  "o": [
+   "Once upon a time.",
+   "Good morning, everyone.",
+   "Thank you for listening.",
+   "Today I will talk about saving electricity at home."
+  ],
+  "k": [
+   "B",
+   "C",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 3,
+  "tp": "Chapter 3 · Detail",
+  "q": "According to the text, how can we save electricity?",
+  "h": "Ada tiga cara yang benar. Satu cara malah memboroskan.",
+  "e": "Teks menyebut mematikan lampu, mencabut charger, dan memakai kipas angin. Menyalakan TV semalaman justru memboroskan listrik.",
+  "tx": "H",
+  "o": [
+   "Leave the TV on all night.",
+   "Turn off the lights when leaving a room.",
+   "Use a fan instead of an air conditioner.",
+   "Unplug the charger when it is not in use."
+  ],
+  "k": [
+   "B",
+   "C",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 3,
+  "tp": "Chapter 3 · Opinion",
+  "q": "Why does the speaker think we should save electricity?",
+  "h": "Cari kalimat yang diawali In my opinion.",
+  "e": "Pembicara berpendapat bahwa hemat listrik melindungi uang kita dan lingkungan. Alasan lain tidak ada di teks.",
+  "tx": "H",
+  "o": [
+   "It protects our money.",
+   "It protects our environment.",
+   "It makes the lights brighter.",
+   "It makes chargers last longer."
+  ],
+  "k": [
+   "A",
+   "B"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 3,
+  "tp": "Chapter 3 · Sequence",
+  "q": "Which sentences use a word that shows order?",
+  "h": "Cari kata first, second, dan third.",
+  "e": "First, second, dan third menunjukkan urutan langkah. “Thank you for listening” adalah ucapan penutup.",
+  "tx": "H",
+  "o": [
+   "Thank you for listening.",
+   "Third, use a fan instead of an air conditioner.",
+   "First, turn off the lights when you leave a room.",
+   "Second, unplug your charger when it is not in use."
+  ],
+  "k": [
+   "B",
+   "C",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 1,
+  "tp": "Chapter 0 · Antonyms",
+  "q": "Which pairs of words are antonyms (opposites)?",
+  "h": "Antonim adalah lawan kata. Satu pasangan malah bermakna sama.",
+  "e": "Hot-cold, happy-sad, dan strong-weak berlawanan. Big dan large bermakna sama, jadi merupakan sinonim.",
+  "o": [
+   "hot – cold",
+   "happy – sad",
+   "big – large",
+   "strong – weak"
+  ],
+  "k": [
+   "A",
+   "B",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 2,
+  "tp": "Chapter 2 · Personality adjectives",
+  "q": "Which words describe a person’s personality?",
+  "h": "Pilih kata yang menggambarkan sifat orang.",
+  "e": "Kind (baik hati), brave (berani), dan honest (jujur) menggambarkan sifat. Kitchen adalah benda, yaitu dapur.",
+  "o": [
+   "kind",
+   "brave",
+   "honest",
+   "kitchen"
+  ],
+  "k": [
+   "A",
+   "B",
+   "C"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 1,
+  "tp": "Chapter 0 · Subject-verb agreement",
+  "q": "Which sentences use correct subject-verb agreement?",
+  "h": "Subjek tunggal she, he, dan it memakai kata kerja dengan -s atau -es.",
+  "e": "She plays, my parents work, dan the students are sudah sesuai subjeknya. Kalimat terakhir salah, seharusnya “He goes to school by bike.”",
+  "o": [
+   "He go to school by bike.",
+   "My parents work in a bank.",
+   "The students are in the hall.",
+   "She plays badminton every Sunday."
+  ],
+  "k": [
+   "B",
+   "C",
+   "D"
+  ]
+ },
+ {
+  "t": "mcma",
+  "b": 2,
+  "tp": "Chapter 2 · Story elements",
+  "q": "Which are the elements of an imaginative story?",
+  "h": "Satu pilihan lebih cocok untuk resep makanan.",
+  "e": "Cerita memiliki tokoh (characters), latar (setting), dan rangkaian kejadian (plot). Ingredients adalah bahan masakan pada teks resep.",
+  "o": [
+   "setting",
+   "characters",
+   "ingredients",
+   "events (plot)"
+  ],
+  "k": [
+   "A",
+   "B",
+   "D"
+  ]
+ },
+ {
+  "t": "bs",
+  "b": 1,
+  "tp": "Chapter 1 · Past tense",
+  "q": "“Yesterday, I eat fried rice for breakfast.” is a correct sentence.",
+  "h": "Ada kata yesterday. Apakah eat sudah tepat?",
+  "e": "Salah. Karena ada kata yesterday, kata kerjanya harus lampau: “Yesterday, I ate fried rice for breakfast.”",
+  "k": "S"
+ },
+ {
+  "t": "bs",
+  "b": 1,
+  "tp": "Chapter 1 · Congratulating",
+  "q": "We say “Congratulations!” when someone wins or gets good news.",
+  "h": "Ingat arti congratulations.",
+  "e": "Benar. Congratulations berarti selamat, dipakai saat seseorang menang atau mendapat kabar baik.",
+  "k": "B"
+ },
+ {
+  "t": "bs",
+  "b": 1,
+  "tp": "Chapter 1 · Recount text",
+  "q": "A recount text tells about events that happened in the past.",
+  "h": "Recount berarti menceritakan kembali.",
+  "e": "Benar. Recount menceritakan kejadian yang sudah terjadi, biasanya dengan urutan waktu dan kata kerja lampau.",
+  "k": "B"
+ },
+ {
+  "t": "bs",
+  "b": 3,
+  "tp": "Chapter 3 · Poster",
+  "q": "A poster usually has a very long paragraph with many details.",
+  "h": "Poster dibaca sekilas oleh orang yang lewat.",
+  "e": "Salah. Poster berisi kalimat pendek dan jelas, serta sering dilengkapi gambar, agar mudah dibaca sekilas.",
+  "k": "S"
+ },
+ {
+  "t": "bs",
+  "b": 1,
+  "tp": "Chapter 0 · Adjectives",
+  "q": "In the sentence “The cat was hungry,” the word “hungry” is an adjective.",
+  "h": "Adjective menjelaskan keadaan atau sifat.",
+  "e": "Benar. Hungry (lapar) menjelaskan keadaan si kucing, jadi termasuk adjective (kata sifat).",
+  "k": "B"
+ },
+ {
+  "t": "bs",
+  "b": 1,
+  "tp": "Chapter 0 · Certainty",
+  "q": "“I am sure he will come” expresses uncertainty.",
+  "h": "I am sure berarti aku yakin.",
+  "e": "Salah. “I am sure” menyatakan keyakinan (certainty). Ungkapan ketidakpastian contohnya “I am not sure”.",
+  "k": "S"
+ },
+ {
+  "t": "bs",
+  "b": 1,
+  "tp": "Chapter 1 · Time connectives",
+  "q": "The word “then” can be used to show the order of events.",
+  "h": "Then berarti kemudian.",
+  "e": "Benar. Then berarti kemudian, seperti first, next, after that, dan finally untuk menunjukkan urutan.",
+  "k": "B"
+ },
+ {
+  "t": "bs",
+  "b": 2,
+  "tp": "Chapter 2 · Imaginative story",
+  "q": "An imaginative story must tell about real events that really happened.",
+  "h": "Imaginative berasal dari kata imagine, yaitu membayangkan.",
+  "e": "Salah. Cerita imajinatif lahir dari imajinasi penulis, misalnya cerita tentang rubah dan gagak yang bisa berteman.",
+  "k": "S"
+ },
+ {
+  "t": "bs",
+  "b": 3,
+  "tp": "Chapter 3 · Presentation",
+  "q": "In a presentation, we can say “Thank you for listening” at the end.",
+  "h": "Cari ucapan penutup yang sopan.",
+  "e": "Benar. Ucapan itu sopan dan lazim dipakai untuk menutup presentasi.",
+  "k": "B"
+ },
+ {
+  "t": "bs",
+  "b": 3,
+  "tp": "Chapter 3 · Presentation",
+  "q": "“Good morning, everyone” is usually said at the end of a presentation.",
+  "h": "Good morning adalah salam pembuka.",
+  "e": "Salah. “Good morning, everyone” adalah salam pembuka. Untuk menutup, kita mengucapkan “Thank you for listening.”",
+  "k": "S"
+ }
+];
+</script>
+<script>
+(function(){
+"use strict";
+var TOTAL=DATA.length,LIMIT=3600000,KEY="eng8-psas-latihan-v1";
+var SEC={
+  pg:{c:"A",n:"Pilihan Ganda",tip:"Pilih satu jawaban."},
+  mcma:{c:"B",n:"Pilihan Ganda Kompleks",tip:"Pilih semua jawaban yang benar."},
+  bs:{c:"C",n:"Benar / Salah",tip:"Pilih Benar atau Salah."}
+};
+var LET=["A","B","C","D"];
+var ui={drawer:false,confirm:null,err:"",copyFail:false};
+var focusSel=null,scrollTo=null;
+var app=document.getElementById("app");
+
+function fresh(k){k=k||{};return {v:1,view:"start",name:k.name||"",kelas:k.kelas||"",startAt:0,endAt:0,endedAt:0,cur:0,ans:{},pend:{},hint:{},done:false,reason:"",font:k.font||0,theme:k.theme||"auto"};}
+function load(){try{var r=localStorage.getItem(KEY);if(r){var o=JSON.parse(r);if(o&&o.v===1)return o;}}catch(e){}return null;}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+var st=load()||fresh();
+
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
+function hasSel(s){return Array.isArray(s)?s.length>0:!!s;}
+function grade(it,sel){
+  if(it.t==="mcma"){return Array.isArray(sel)&&sel.slice().sort().join(",")===it.k.slice().sort().join(",");}
+  return sel===it.k;
+}
+function qs(n){
+  var a=st.ans[n];
+  if(a)return {done:true,sel:a.sel,ok:a.ok};
+  if(st.done)return {done:true,sel:null,ok:false,none:true};
+  return {done:false,sel:st.pend[n]};
+}
+function fmt(ms){ms=Math.max(0,ms);var s=Math.ceil(ms/1000),m=Math.floor(s/60);s=s%60;return (m<10?"0":"")+m+":"+(s<10?"0":"")+s;}
+function fmtDur(ms){var s=Math.max(0,Math.round(ms/1000));return Math.floor(s/60)+" mnt "+(s%60)+" dtk";}
+function tcls(rem){return rem<=300000?" t-bad":rem<=600000?" t-warn":"";}
+function answeredCount(){return Object.keys(st.ans).length;}
+function applySettings(){
+  var r=document.documentElement;
+  r.style.fontSize=(st.font===1?20:st.font===-1?16:18)+"px";
+  if(st.theme==="auto")r.removeAttribute("data-theme");else r.setAttribute("data-theme",st.theme);
+}
+
+/* ---------- tampilan ---------- */
+function vStart(){
+  var d=new Date().toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  return '<main class="gut start"><div class="wrap">'+
+  '<div class="flagbar" role="img" aria-label="Bendera Union Jack"></div><p class="eyebrow">Kelas VIII · Semester ganjil</p>'+
+  '<h1>Latihan PSAS Bahasa Inggris</h1><p class="fine">Materi: English for Nusantara Kelas VIII, Chapter 0–3. Setiap bacaan dilengkapi glossary.</p>'+
+  '<div class="facts"><div><b>50</b><span>soal</span></div><div><b>60</b><span>menit</span></div><div><b>2</b><span>poin per soal</span></div></div>'+
+  '<form id="f" class="card form" autocomplete="off" novalidate>'+
+  '<label for="nama">Nama</label>'+
+  '<input id="nama" type="text" value="'+esc(st.name)+'" placeholder="Tulis nama lengkap" autocomplete="name" enterkeyhint="next">'+
+  '<label for="kelas">Kelas <small>(boleh dikosongkan)</small></label>'+
+  '<input id="kelas" type="text" value="'+esc(st.kelas)+'" placeholder="Contoh: VIII A" enterkeyhint="done">'+
+  (ui.err?'<p class="err" role="alert">'+ui.err+'</p>':'')+
+  '<p class="date">'+d+'</p>'+
+  '<button class="btn pri big" type="submit">Mulai mengerjakan</button>'+
+  '<p class="fine">Waktu 60 menit mulai berjalan saat tombol ditekan.</p>'+
+  '</form>'+
+  '<ul class="parts"><li><span>A · Pilihan Ganda</span><b>25 soal</b></li><li><span>B · Pilihan Ganda Kompleks</span><b>15 soal</b></li><li><span>C · Benar / Salah</span><b>10 soal</b></li></ul>'+
+  '</div></main>';
+}
+
+function vOpts(it,s){
+  var list=it.t==="bs"?[["B","Benar"],["S","Salah"]]:it.o.map(function(t,j){return [LET[j],t];});
+  var out='<div class="opts'+(it.t==="mcma"?" mc":"")+(it.t==="bs"?" two":"")+'" role="group" aria-label="Pilihan jawaban">';
+  list.forEach(function(p){
+    var L=p[0];
+    var sel=it.t==="mcma"?(Array.isArray(s.sel)&&s.sel.indexOf(L)>=0):s.sel===L;
+    var isKey=it.t==="mcma"?it.k.indexOf(L)>=0:it.k===L;
+    var cls="opt",tag="";
+    if(s.done){
+      if(isKey&&sel){cls+=" ok";tag="✓ Benar";}
+      else if(!isKey&&sel){cls+=" bad";tag="✕ Salah";}
+      else if(isKey){cls+=" miss";tag=it.t==="mcma"?"Seharusnya dipilih":"Jawaban benar";}
+    }else if(sel){cls+=" sel";}
+    var badge=it.t==="bs"?"":'<span class="lt" aria-hidden="true">'+L+'</span>';
+    out+='<button type="button" class="'+cls+'" data-act="pick" data-v="'+L+'" aria-pressed="'+(sel?"true":"false")+'"'+(s.done?" disabled":"")+'>'+badge+
+      '<span class="ot"><span>'+p[1]+'</span>'+(tag?'<span class="tag">'+tag+'</span>':'')+'</span></button>';
+  });
+  return out+'</div>';
+}
+
+function vFb(it,s){
+  if(!s.done)return "";
+  var keyTxt=it.t==="mcma"?it.k.join(", "):it.t==="bs"?(it.k==="B"?"Benar":"Salah"):it.k;
+  var cls,head;
+  if(s.none){cls="fb none";head="Tidak dijawab";}
+  else if(s.ok){cls="fb ok";head="✓ Jawaban benar";}
+  else{cls="fb bad";head="✕ Belum tepat";}
+  return '<section class="'+cls+'"><h2>'+head+'</h2><p class="key">Kunci jawaban: <b>'+keyTxt+'</b></p><p>'+it.e+'</p></section>';
+}
+
+function vBar(it,s){
+  var i=st.cur,n=i+1,last=i===TOTAL-1,rev=st.done;
+  var prev='<button class="btn sq" data-act="prev" aria-label="Soal sebelumnya"'+(i===0?" disabled":"")+'>‹</button>';
+  var mid,pri;
+  if(rev){
+    mid='<button class="btn" data-act="toresult">Hasil</button>';
+    pri=last?'<button class="btn pri" data-act="toresult">Lihat hasil</button>':'<button class="btn pri" data-act="next">Lanjut ›</button>';
+  }else if(!s.done){
+    mid='<button class="btn" data-act="hint"'+(st.hint[n]?" disabled":"")+'>Petunjuk</button>';
+    pri='<button class="btn pri" data-act="check"'+(hasSel(s.sel)?"":" disabled")+'>Periksa</button>';
+  }else{
+    mid='<button class="btn" data-act="hint" disabled>Petunjuk</button>';
+    pri='<button class="btn pri" data-act="next">'+(last?(ui.confirm==="fin"?"Ketuk lagi":"Selesai"):"Lanjut ›")+'</button>';
+  }
+  return '<div class="bar"><div class="gut"><div class="bar-in wrap">'+prev+mid+pri+'</div></div></div>';
+}
+
+function passRange(id){var a=[];DATA.forEach(function(d,i){if(d.tx===id)a.push(i+1);});return a.length>1?a[0]+"–"+a[a.length-1]:String(a[0]);}
+function vPass(id){
+  var p=PASS[id],g="";
+  if(p.g&&p.g.length){g='<details class="gloss" open><summary>Glossary</summary><dl>'+p.g.map(function(x){return '<dt>'+x[0]+'</dt><dd>'+x[1]+'</dd>';}).join("")+'</dl></details>';}
+  return '<section class="pass" aria-label="Teks bacaan"><p class="pl">'+p.k+' untuk soal nomor '+passRange(id)+'</p>'+
+    (p.nt?'':'<h3>'+p.t+'</h3>')+'<div class="pb">'+p.h+'</div>'+g+'</section>';
+}
+function vQuiz(){
+  var i=st.cur,n=i+1,it=DATA[i],s=qs(n),sec=SEC[it.t],rev=st.done;
+  var answered=answeredCount(),rem=st.endAt-Date.now();
+  var head='<header class="top"><div class="gut"><div class="top-in wrap">'+
+    '<button class="btn sm" data-act="drawer" aria-label="Buka daftar soal">Daftar</button>'+
+    '<div class="prog"><div class="prog-t"><b>Soal '+n+'</b> dari '+TOTAL+'</div>'+
+    '<div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="'+TOTAL+'" aria-valuenow="'+answered+'" aria-label="Soal terjawab"><i style="width:'+(answered/TOTAL*100)+'%"></i></div></div>'+
+    (rev?'<div class="timer"><small>Mode</small><b style="font-size:1rem">Tinjauan</b></div>':
+      '<div id="tbox" class="timer'+tcls(rem)+'"><small>Sisa waktu</small><b id="timer">'+fmt(rem)+'</b></div>')+
+    '</div></div></header>';
+  var m='<main class="gut"><div class="wrap">';
+  if(ui.confirm==="fin"&&!rev)m+='<p class="note" role="status">Masih ada '+(TOTAL-answered)+' soal belum dijawab. Ketuk Selesai sekali lagi untuk mengakhiri.</p>';
+  m+='<article class="card q"><div class="chip">'+sec.c+' · '+sec.n+'</div><p class="tip">'+it.tp+' · '+sec.tip+'</p>'+(it.tx?vPass(it.tx):'')+'<p class="qt">'+it.q+'</p>'+
+    vOpts(it,s)+
+    (st.hint[n]&&!s.done?'<div class="hint" id="hintbox" role="note"><b>Petunjuk:</b> '+it.h+'</div>':'')+
+    '<div aria-live="polite">'+vFb(it,s)+'</div></article></div></main>';
+  return head+m+vBar(it,s);
+}
+
+function counts(){
+  var sec={pg:{ok:0,n:0},mcma:{ok:0,n:0},bs:{ok:0,n:0}},tot=0;
+  DATA.forEach(function(it,i){var a=st.ans[i+1];sec[it.t].n++;if(a&&a.ok){sec[it.t].ok++;tot++;}});
+  return {sec:sec,tot:tot};
+}
+function resultText(){
+  var c=counts();
+  return "Latihan PSAS Bahasa Inggris Kelas VIII\nNama: "+st.name+(st.kelas?"\nKelas: "+st.kelas:"")+
+    "\nNilai: "+(c.tot*2)+" ("+c.tot+" dari "+TOTAL+" soal benar)\nWaktu: "+fmtDur(st.endedAt-st.startAt)+
+    "\nPetunjuk dipakai: "+Object.keys(st.hint).length+" soal";
+}
+function vResult(){
+  var c=counts(),answered=answeredCount(),hints=Object.keys(st.hint).length;
+  var date=new Date(st.startAt).toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"});
+  var rows="";
+  ["pg","mcma","bs"].forEach(function(t){
+    var r=c.sec[t];
+    rows+='<div class="row"><div><span>'+SEC[t].c+' · '+SEC[t].n+'</span><b>'+r.ok+' / '+r.n+'</b></div><div class="meter"><i class="ok" style="width:'+(r.ok/r.n*100)+'%"></i></div></div>';
+  });
+  return '<main class="gut res"><div class="wrap">'+
+    '<p class="eyebrow">Hasil latihan</p>'+
+    '<p class="who"><b>'+esc(st.name)+'</b>'+(st.kelas?' · '+esc(st.kelas):'')+' · '+date+'</p>'+
+    '<div class="card"><div class="score"><b>'+(c.tot*2)+'</b><span>dari 100</span></div>'+
+    '<p>'+c.tot+' dari '+TOTAL+' soal benar</p></div>'+
+    '<div class="card rows">'+rows+'</div>'+
+    '<div class="card rows"><h3>Per bab</h3>'+babRows()+'</div>'+
+    '<div class="card rows">'+
+      '<div class="row"><div><span>Waktu pengerjaan</span><b>'+fmtDur(st.endedAt-st.startAt)+'</b></div></div>'+
+      '<div class="row"><div><span>Tidak dijawab</span><b>'+(TOTAL-answered)+' soal</b></div></div>'+
+      '<div class="row"><div><span>Petunjuk dipakai</span><b>'+hints+' soal</b></div></div>'+
+      (st.reason==="time"?'<p><span class="badge">Waktu habis</span></p>':'')+
+    '</div>'+
+    '<div class="card"><h3>Tinjau jawaban dan penjelasan</h3>'+palette()+'</div>'+
+    '<div class="acts">'+
+      '<button class="btn pri big" data-act="review">Tinjau dari soal 1</button>'+
+      '<button class="btn big" data-act="copy">Salin hasil</button>'+
+      (ui.copyFail?'<textarea class="copybox" id="cbox" readonly aria-label="Teks hasil">'+esc(resultText())+'</textarea>':'')+
+      '<button class="btn big" data-act="restart">'+(ui.confirm==="rs"?"Ketuk lagi untuk mengulang":"Kerjakan ulang")+'</button>'+
+    '</div></div></main>';
+}
+
+var BAB={1:"Chapter 0–1 · Ungkapan, grammar, recount",2:"Chapter 2 · Cerita dan puisi",3:"Chapter 3 · Poster dan presentasi"};
+function babRows(){
+  var r={1:{ok:0,n:0},2:{ok:0,n:0},3:{ok:0,n:0}};
+  DATA.forEach(function(it,i){var a=st.ans[i+1];r[it.b].n++;if(a&&a.ok)r[it.b].ok++;});
+  var o="";
+  [1,2,3].forEach(function(b){o+='<div class="row"><div><span>'+BAB[b]+'</span><b>'+r[b].ok+' / '+r[b].n+'</b></div><div class="meter"><i class="ok" style="width:'+(r[b].ok/r[b].n*100)+'%"></i></div></div>';});
+  return o;
+}
+function palette(){
+  var g="";
+  ["pg","mcma","bs"].forEach(function(t){
+    g+='<h3 style="margin-top:1rem">'+SEC[t].c+' · '+SEC[t].n+'</h3><div class="pal">';
+    DATA.forEach(function(it,i){
+      if(it.t!==t)return;
+      var n=i+1,a=st.ans[n];
+      var c="pn"+(a?(a.ok?" ok":" bad"):(hasSel(st.pend[n])?" sel":""))+(st.view==="quiz"&&i===st.cur?" cur":"");
+      var mark=a?(a.ok?"✓":"✕"):"";
+      var lab="Soal "+n+(a?(a.ok?", benar":", salah"):", belum dijawab");
+      g+='<button class="'+c+'" data-act="goto" data-n="'+i+'" aria-label="'+lab+'"><span>'+n+'</span>'+(mark?'<small aria-hidden="true">'+mark+'</small>':'')+'</button>';
+    });
+    g+='</div>';
+  });
+  return g;
+}
+
+function vDrawer(){
+  if(!ui.drawer||st.view==="start")return "";
+  var answered=answeredCount();
+  var seg=function(act,val,cur,label){return '<button class="btn" data-act="'+act+'" data-v="'+val+'" aria-pressed="'+(cur===val?"true":"false")+'">'+label+'</button>';};
+  return '<div class="scrim" data-act="closeDrawer"></div>'+
+  '<aside class="drawer gut" role="dialog" aria-modal="true" aria-label="Daftar soal"><div class="d-in">'+
+    '<div class="d-head"><h2>Daftar soal</h2><button class="btn sm" data-act="closeDrawer">Tutup</button></div>'+
+    '<p class="fine" style="font-size:.95rem;color:var(--muted)">Terjawab '+answered+' dari '+TOTAL+'</p>'+
+    '<div class="legend"><span>✓ benar</span><span>✕ salah</span><span>Garis tebal: soal ini</span></div>'+
+    '<div>'+palette()+'</div>'+
+    '<div><h3>Ukuran huruf</h3><div class="seg">'+seg("font","-1",String(st.font),"Kecil")+seg("font","0",String(st.font),"Sedang")+seg("font","1",String(st.font),"Besar")+'</div></div>'+
+    '<div><h3>Tema</h3><div class="seg">'+seg("theme","auto",st.theme,"Otomatis")+seg("theme","light",st.theme,"Terang")+seg("theme","dark",st.theme,"Gelap")+'</div></div>'+
+    (st.done?'':'<button class="btn big" data-act="finish">'+(ui.confirm==="fin"?"Ketuk lagi untuk selesai":"Selesaikan sekarang")+'</button>')+
+  '</div></aside>';
+}
+
+function render(keep){
+  var y=window.scrollY;
+  var html=st.view==="start"?vStart():st.view==="result"?vResult():vQuiz();
+  html+=vDrawer();
+  app.innerHTML=html;
+  document.body.style.overflow=ui.drawer&&st.view!=="start"?"hidden":"";
+  if(keep)window.scrollTo(0,y);
+  if(focusSel){var f=app.querySelector(focusSel);if(f){try{f.focus({preventScroll:true});}catch(e){}}focusSel=null;}
+  if(scrollTo){var t=app.querySelector(scrollTo);if(t){try{t.scrollIntoView({block:"nearest"});}catch(e){}}scrollTo=null;}
+}
+
+/* ---------- alur ---------- */
+function startQuiz(){
+  var nm=st.name.trim();
+  if(!nm){ui.err="Isi nama dulu sebelum mulai.";render();var el=document.getElementById("nama");if(el)el.focus();return;}
+  ui.err="";st.name=nm;st.view="quiz";st.startAt=Date.now();st.endAt=st.startAt+LIMIT;st.endedAt=0;
+  st.cur=0;st.ans={};st.pend={};st.hint={};st.done=false;st.reason="";
+  save();render();window.scrollTo(0,0);
+}
+function finish(reason){
+  if(st.done)return;
+  Object.keys(st.pend).forEach(function(n){
+    var sel=st.pend[n];
+    if(hasSel(sel)&&!st.ans[n])st.ans[n]={sel:sel,ok:grade(DATA[n-1],sel)};
+  });
+  st.pend={};st.done=true;st.reason=reason;st.endedAt=Math.min(Date.now(),st.endAt);st.view="result";
+  ui.drawer=false;ui.confirm=null;ui.copyFail=false;
+  save();render();window.scrollTo(0,0);
+}
+function askFinish(){
+  var un=TOTAL-answeredCount();
+  if(un>0&&ui.confirm!=="fin"){ui.confirm="fin";render(true);return;}
+  finish("manual");
+}
+function tick(){
+  if(st.view!=="quiz"||st.done)return;
+  var rem=st.endAt-Date.now();
+  var el=document.getElementById("timer"),box=document.getElementById("tbox");
+  if(el)el.textContent=fmt(rem);
+  if(box)box.className="timer"+tcls(rem);
+  if(rem<=0)finish("time");
+}
+
+app.addEventListener("click",function(e){
+  var el=e.target.closest("[data-act]");
+  if(!el||el.disabled)return;
+  var act=el.getAttribute("data-act"),n=st.cur+1,it=DATA[st.cur];
+  if(act!=="next"&&act!=="finish"&&act!=="restart")ui.confirm=null;
+  switch(act){
+    case "pick":
+      if(st.done||st.ans[n])break;
+      var v=el.getAttribute("data-v");
+      if(it.t==="mcma"){
+        var cur=(st.pend[n]||[]).slice(),k=cur.indexOf(v);
+        if(k>=0)cur.splice(k,1);else cur.push(v);
+        cur.sort();st.pend[n]=cur;
+      }else st.pend[n]=v;
+      focusSel='[data-act="pick"][data-v="'+v+'"]';
+      save();render(true);break;
+    case "check":
+      var sel=st.pend[n];
+      if(!hasSel(sel)||st.ans[n]||st.done)break;
+      st.ans[n]={sel:sel,ok:grade(it,sel)};delete st.pend[n];
+      focusSel='[data-act="next"]';scrollTo=".fb";
+      save();render(true);break;
+    case "hint":
+      if(st.hint[n]||st.ans[n]||st.done)break;
+      st.hint[n]=true;scrollTo="#hintbox";save();render(true);break;
+    case "prev":
+      if(st.cur>0){st.cur--;save();render();window.scrollTo(0,0);}break;
+    case "next":
+      if(st.cur<TOTAL-1){st.cur++;save();render();window.scrollTo(0,0);}
+      else if(!st.done)askFinish();
+      else{st.view="result";render();window.scrollTo(0,0);}
+      break;
+    case "goto":
+      st.cur=parseInt(el.getAttribute("data-n"),10);ui.drawer=false;st.view="quiz";save();render();window.scrollTo(0,0);break;
+    case "drawer":ui.drawer=true;focusSel='.drawer [data-act="closeDrawer"].btn';render(true);break;
+    case "closeDrawer":ui.drawer=false;ui.confirm=null;render(true);break;
+    case "font":st.font=parseInt(el.getAttribute("data-v"),10);applySettings();save();render(true);break;
+    case "theme":st.theme=el.getAttribute("data-v");applySettings();save();render(true);break;
+    case "finish":askFinish();break;
+    case "toresult":st.view="result";ui.drawer=false;save();render();window.scrollTo(0,0);break;
+    case "review":st.cur=0;st.view="quiz";save();render();window.scrollTo(0,0);break;
+    case "copy":
+      var txt=resultText();
+      var fail=function(){ui.copyFail=true;render(true);var b=document.getElementById("cbox");if(b){b.focus();b.select();}};
+      try{
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(txt).then(function(){ui.copyFail=false;var b=el;b.textContent="Tersalin";setTimeout(function(){if(b.isConnected)b.textContent="Salin hasil";},2000);},fail);
+        }else fail();
+      }catch(err){fail();}
+      break;
+    case "restart":
+      if(ui.confirm!=="rs"){ui.confirm="rs";render(true);break;}
+      ui.confirm=null;ui.copyFail=false;st=fresh({name:st.name,kelas:st.kelas,font:st.font,theme:st.theme});
+      save();render();window.scrollTo(0,0);break;
+  }
+});
+app.addEventListener("input",function(e){
+  if(e.target.id==="nama"){st.name=e.target.value;save();}
+  else if(e.target.id==="kelas"){st.kelas=e.target.value;save();}
+});
+app.addEventListener("submit",function(e){e.preventDefault();startQuiz();});
+(function(){var x0=0,y0=0;document.addEventListener("touchstart",function(e){var t=e.touches[0];x0=t.clientX;y0=t.clientY;},{passive:true});
+document.addEventListener("touchend",function(e){if(!st||st.view!=="quiz"||ui.drawer)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;if(Math.abs(dx)<70||Math.abs(dy)>Math.abs(dx)*.6)return;if(e.target.closest&&e.target.closest("input,textarea"))return;var b=document.querySelector('[data-act="'+(dx<0?"next":"prev")+'"]');if(b&&!b.disabled)b.click();},{passive:true});})();
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&ui.drawer){ui.drawer=false;render(true);}});
+document.addEventListener("visibilitychange",tick);
+setInterval(tick,1000);
+
+applySettings();
+if(st.view==="quiz"&&!st.done&&Date.now()>=st.endAt)finish("time");else render();
+})();
+</script>
+
+</body></html>
